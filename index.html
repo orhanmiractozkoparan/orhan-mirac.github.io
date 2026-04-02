@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Geleceğin yazılımına şekil veren, modern web teknolojileriyle donatılmış yüksek performanslı portfolyo.">
+    <title>Portfolyo | Stable Hybrid Edition</title>
+
+    <!-- Icons & Global Styles -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ── OVERLAYS ── -->
+    <div class="loader-curtain" id="loader">
+        <h2 class="loader-logo" id="loaderLogo">P<span>.</span></h2>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+    <div class="cine-grain"></div>
+
+    <div class="aura-container">
+        <div class="aura-blob aura-1" id="aura1"></div>
+        <div class="aura-blob aura-2" id="aura2"></div>
+        <div class="aura-blob aura-3" id="aura3"></div>
+    </div>
+
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-follow" id="cursorFollow"></div>
+
+    <!-- ── NAVIGATION ── -->
+    <nav class="nav-container">
+        <a href="#" class="nav-logo">O.M.T<span>.</span></a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Work</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- ── HERO SECTION ── -->
+    <div class="hero-wrapper" id="home">
+        <div class="hero-image-container">
+            <img src="resim.png" alt="Hero Image" class="hero-image" id="heroImg">
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title" id="heroTitle">
+                <span class="reveal-line">ORHAN MİRAÇ</span>
+                <span class="reveal-line">TOZKOPARAN</span>
+            </h1>
+            <p class="hero-subtitle" id="heroSubtitle">YAZILIM & OYUN GELİŞTİRME — ANKARA</p>
+        </div>
+    </div>
+
+    <!-- ── MARQUEE ── -->
+    <div class="marquee">
+        <div class="marquee-inner">
+            <div class="marquee-item">GSAP <span class="marquee-dot"></span></div>
+            <div class="marquee-item">JAVASCRIPT <span class="marquee-dot"></span></div>
+            <div class="marquee-item">UI DESIGN <span class="marquee-dot"></span></div>
+            <div class="marquee-item">PERFORMANCE <span class="marquee-dot"></span></div>
+            <!-- Loop -->
+            <div class="marquee-item">GSAP <span class="marquee-dot"></span></div>
+            <div class="marquee-item">JAVASCRIPT <span class="marquee-dot"></span></div>
+            <div class="marquee-item">UI DESIGN <span class="marquee-dot"></span></div>
+            <div class="marquee-item">PERFORMANCE <span class="marquee-dot"></span></div>
+        </div>
+    </div>
+
+    <!-- ── MAIN CONTENT ── -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about" style="padding: 10rem var(--container-padding);">
+            <div class="about-grid">
+                <div>
+                    <h2 class="section-title reveal-up" style="font-family:'Anton',sans-serif; font-size: 5rem;">
+                        HAKKIMDA</h2>
+                    <p style="font-size: 1.8rem; margin-top: 2rem; font-weight: 300;" class="reveal-up">
+                        Kendi araçlarımı yazmaktan ve sistemlerin detayına inmekten keyif alan bir geliştirici adayıyım.
+                        <span style="color:var(--primary)">Python, JavaScript ve Unreal Engine 5</span> ile projeler
+                        üretiyorum. Yazılımın sadece yüzeyinde kalmaz, detaylarını çözene kadar durmam.
+                    </p>
+                    <p style="font-size: 1.1rem; margin-top: 2rem; color: var(--text-muted);" class="reveal-up">
+                        EĞİTİM: Ostim Şehit Alper Zor Mesleki ve Teknik Anadolu Lisesi — Bilişim / Yazılım
+                    </p>
+                </div>
+            </div>
+
+            <!-- New Traits Section -->
+            <div class="traits-grid">
+                <div class="trait-card reveal-up">
+                    <i class="fas fa-search"></i>
+                    <h4>Detay Odaklı</h4>
+                    <p>Yüzeysel işler bana göre değil. Bir sistemi en ince detayına kadar çözmeden rahat etmem.</p>
+                </div>
+                <div class="trait-card reveal-up">
+                    <i class="fas fa-rocket"></i>
+                    <h4>Sınırları Zorlayan</h4>
+                    <p>Var olan sistemlerle yetinmek yerine, yenilik denemekten ve en uç sınırları zorlamaktan kaçmam.
+                    </p>
+                </div>
+                <div class="trait-card reveal-up">
+                    <i class="fas fa-users"></i>
+                    <h4>Ekip Oyuncusu</h4>
+                    <p>Ekip içinde uyumlu, koordine ve sorumluluk alan bir yapıya sahibim. Süreçlere teknik yön veririm.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── HYPER 3D GALLERY (EXPERIENCE) ── -->
+        <section id="projects" class="hyper-container">
+            <div class="hyper-viewport">
+                <!-- 3D WORLD -->
+                <div class="hyper-world" id="hyperWorld"></div>
+
+                <!-- HUD OVERLAY -->
+                <div class="hud-overlay">
+                    <div class="hud-top">
+                        <span>SYS.READY // STABLE_v2.0</span>
+                        <div class="hud-line"></div>
+                        <span>COORD: <strong id="hudCoord">000</strong></span>
+                    </div>
+                    <div class="hud-bottom">
+                        <span>ARCHIVE_ACCESSED</span>
+                        <div class="hud-line"></div>
+                        <span>SCROLL_VELOCITY // <strong id="hudVel">0.00</strong></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals Section -->
+        <section class="goals-banner reveal-up">
+            <h2 class="section-tag"
+                style="margin-bottom:3rem; color:var(--primary); font-size: 0.8rem; letter-spacing:0.3em;">HEDEFİM</h2>
+            <p class="goals-text">
+                Daha fazla gerçek projede sorumluluk alarak, kendimi <em>Yazılım ve Oyun Geliştirme</em> tarafında en uç
+                sınırlara taşımak istiyorum.
+            </p>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact"
+            style="text-align: center; padding: 15rem var(--container-padding); border-top: 1px solid var(--line);">
+            <div class="reveal-up">
+                <h2 style="font-family:'Anton',sans-serif; font-size: 6rem;">İLETİŞİM</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">0554 503 54 40 —
+                    orhanmiractozkoparan46@gmail.com</p>
+                <a href="mailto:orhanmiractozkoparan46@gmail.com"
+                    style="font-size: 2.5rem; display: block; color: var(--text-main); text-decoration: none; border-bottom: 2px solid var(--primary);">BANA
+                    ULAŞIN.</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer style="padding: 50px var(--container-padding);">
+        <p>© 2026 Created by Orhan Miraç Tozkoparan</p>
+    </footer>
+
+    <!-- GSAP & Core JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

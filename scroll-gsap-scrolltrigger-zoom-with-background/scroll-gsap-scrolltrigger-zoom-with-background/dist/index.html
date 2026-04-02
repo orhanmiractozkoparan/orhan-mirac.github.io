@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Scroll — GSAP ScrollTrigger Zoom with Background</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- ── PINNED WRAPPER ── -->
+<div class="wrapper" id="wrapper">
+
+  <!-- Electric BG -->
+  <div class="bg-plasma" id="bgPlasma"></div>
+
+  <!-- Image -->
+  <div class="image-container" id="imgContainer">
+    <img src="https://images.unsplash.com/photo-1589848315097-ba7b903cc1cc?q=80&w=2070&auto=format&fit=crop" alt="hero" id="heroImg">
+  </div>
+
+  <!-- Scanlines -->
+  <div class="scanlines"></div>
+
+  <!-- Corner brackets -->
+  <div class="brackets">
+    <div class="bracket bracket-tl" id="bTL"></div>
+    <div class="bracket bracket-tr" id="bTR"></div>
+    <div class="bracket bracket-bl" id="bBL"></div>
+    <div class="bracket bracket-br" id="bBR"></div>
+  </div>
+
+  <!-- Big title -->
+  <div class="hero-overlay">
+    <div class="hero-title" id="heroTitle">
+      <div class="row"><span id="rowA">FUTURE</span></div>
+      <div class="row"><span id="rowB">IS NOW</span></div>
+    </div>
+  </div>
+
+  <!-- Floating badges -->
+  <div class="badge-float" id="badgeLeft" style="top:18%;left:5%;">★ Y2K FOREVER</div>
+  <div class="badge-float pink-bg" id="badgeMid" style="top:12%;right:8%;">SELECTED WORK</div>
+  <div class="badge-float orange-bg" id="badgeBot" style="bottom:22%;right:6%;">2024 — NOW</div>
+
+  <!-- Deco stars -->
+  <div class="deco-star" id="s1" style="top:25%;left:28%;color:var(--pink)">✦</div>
+  <div class="deco-star" id="s2" style="top:60%;left:10%;color:var(--dark)">★</div>
+  <div class="deco-star" id="s3" style="top:30%;right:25%;color:var(--orange)">✦</div>
+  <div class="deco-star" id="s4" style="bottom:28%;left:22%;color:var(--cyan)">★</div>
+
+  <!-- Credit -->
+  <a class="cp-credit" href="https://codepen.io/Margarita-the-solid" target="_blank" rel="noopener">
+    codepen.io/Margarita-the-solid
+  </a>
+
+  <!-- HUD bar -->
+  <div class="hud-bar">
+    <span class="hud-label">Scroll to enter</span>
+    <div class="hud-line"></div>
+    <span class="hud-label" id="hudYear">2024</span>
+  </div>
+
+</div>
+
+<!-- ── BELOW SECTION ── -->
+<div class="section-below">
+  <div class="bg-plasma"></div>
+  <div class="below-text" id="belowText">
+    THE WORK<em>SPEAKS.</em>
+  </div>
+</div>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js'></script>
+<script src='https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
